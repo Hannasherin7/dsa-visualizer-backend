@@ -1,0 +1,6 @@
+target/
+.git/
+.tools/
+.idea/
+node_modules/
+*.log
